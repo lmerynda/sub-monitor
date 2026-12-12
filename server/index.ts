@@ -5,7 +5,7 @@ import {
 } from 'node:http';
 import { readFile, writeFile, mkdir, rename, stat } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
-import webpush from 'web-push';
+import * as webpush from 'web-push';
 import {
   defaultReminderPreferences,
   hourLabel,
